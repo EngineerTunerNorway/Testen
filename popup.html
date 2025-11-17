@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etsy Scam Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛡️ Etsy Scam Detector</h1>
+      <p class="subtitle">Protecting you from malicious links</p>
+    </header>
+
+    <section class="stats-section">
+      <h2>Statistics</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="linksScanned">0</div>
+          <div class="stat-label">Links Scanned</div>
+        </div>
+        <div class="stat-card danger">
+          <div class="stat-value" id="threatsDetected">0</div>
+          <div class="stat-label">Threats Detected</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-value" id="reportsSubmitted">0</div>
+          <div class="stat-label">Reports Submitted</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reports-section">
+      <h2>Recent Detections</h2>
+      <div id="reportsList" class="reports-list">
+        <p class="no-reports">No threats detected yet. Keep browsing safely!</p>
+      </div>
+      <button id="clearReports" class="btn btn-secondary">Clear History</button>
+    </section>
+
+    <section class="settings-section">
+      <h2>Settings</h2>
+
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="autoReport" checked>
+          <span>Auto-report detected scams</span>
+        </label>
+        <p class="setting-description">Automatically log scam reports when detected</p>
+      </div>
+
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="notifications" checked>
+          <span>Show notifications</span>
+        </label>
+        <p class="setting-description">Get notified when scam links are detected</p>
+      </div>
+
+      <div class="setting-item">
+        <label for="sensitivity">Detection Sensitivity:</label>
+        <select id="sensitivity">
+          <option value="low">Low - Only obvious scams</option>
+          <option value="medium" selected>Medium - Balanced</option>
+          <option value="high">High - Maximum protection</option>
+        </select>
+        <p class="setting-description">Adjust how aggressively to detect potential scams</p>
+      </div>
+    </section>
+
+    <section class="help-section">
+      <h2>How to Report on Etsy</h2>
+      <ol>
+        <li>Click the three dots (...) on the message</li>
+        <li>Select "Report this member"</li>
+        <li>Choose "Spam or suspicious content"</li>
+        <li>Submit your report</li>
+      </ol>
+      <p class="warning-text">
+        ⚠️ Never click suspicious links. Always verify sender identity before taking action.
+      </p>
+    </section>
+
+    <footer>
+      <p class="version">Version 1.0.0</p>
+      <p class="disclaimer">This extension is not affiliated with Etsy</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

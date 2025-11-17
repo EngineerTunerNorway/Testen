@@ -1,0 +1,39 @@
+# Chrome Extension Development
+*.pem
+*.crx
+*.zip
+
+# Icons (users should generate their own)
+icons/*.png
+!icons/README.md
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build artifacts
+dist/
+build/
+
+# Node modules (if using build tools)
+node_modules/
+
+# Temporary files
+tmp/
+temp/
